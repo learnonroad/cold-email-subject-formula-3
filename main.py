@@ -8,7 +8,10 @@ directory.
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "Formula: [specific result] for [team] without [pain]. Example: 3 fewer stockouts for Northwind ops, no new software."
+FORMULA = "Formula: [specific result] for [team] without [pain]. "
+EXAMPLE = "Example: 3 fewer stockouts for Northwind ops, no new software."
+
+ENTRY_TEXT = FORMULA + EXAMPLE
 
 
 def main() -> None:
